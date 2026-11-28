@@ -50,11 +50,24 @@
 | `Dropbox\www\studio\quick-highlight` | Quick Highlight | `satsuki-thyme/quick-highlight` |
 | `Dropbox\scribe\project\novel-creator` | 小説クリエイター | `satsuki-thyme/novel-creator` |
 
+### AI 共通の外部記憶
+
+| Dropbox ファイル | 役割 | GitHub への反映 |
+|---|---|---|
+| `Dropbox\ai\etc\external-memory.md` | ChatGPT・Codex・その他の AI が共通で参照・更新する、ユーザー所有の外部記憶の正本 | 通常の反映対象外 |
+
+- ユーザーの方針・嗜好、利用環境、過去の経緯など、複数の AI やセッションで継続的に利用する価値のある確認済みの情報を扱う。
+- 特定の AI の内部メモリや会話履歴とは別の参考情報であり、指示書やプロジェクト管理文書の代わりにはしない。必要に応じて正本の最新版を参照する。
+- 参照・更新・削除・競合防止・改名バックアップの例外・保存後の検証については、各 AI に適用される共通外部記憶の運用規則に従う。
+- 外部記憶を GitHub 等へ公開・転送する場合は、通常のファイル更新とは別の操作としてユーザーの明示的な許可を必要とする。
+
 ### ルート対応
 
 | Dropbox フォルダまたはパターン | AI の運用に関するデータ | GitHub リポジトリ | パスの対応 |
 |---|---|---|---|
-| `Dropbox\ai` | `satsuki-thyme/ai` | `Dropbox\ai\` より後の相対パスを、区切りを `/` にしてリポジトリ内パスにする。 |
+| `Dropbox\ai` | AI の運用に関するデータ | `satsuki-thyme/ai` | `Dropbox\ai\` より後の相対パスを、区切りを `/` にしてリポジトリ内パスにする。 |
+
+`Dropbox\ai\etc\external-memory.md` は上記のルート対応による通常の GitHub 反映対象から除外する。外部記憶の参照・更新には Dropbox 側の正本を用いる。
 
 ### その他
 
