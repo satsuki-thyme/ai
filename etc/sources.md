@@ -43,6 +43,7 @@
 
 | Dropbox フォルダまたはパターン | 内容 | GitHub リポジトリ |
 |---|---|---|
+| `Dropbox\www\studio\Codex-Notification` | Codex Notification | `satsuki-thyme/Codex-Notification` |
 | `Dropbox\www\studio\tabaqac` | tabaqac | `satsuki-thyme/tabaqac` |
 | `Dropbox\www\studio\markdown-preview-via-js-transforms` | Markdown Preview via JS Transforms | `satsuki-thyme/markdown-preview-via-js-transforms` |
 | `Dropbox\www\studio\character-relationship-chart` | Character Relationship Chart | `satsuki-thyme/character-relationship-chart` |
